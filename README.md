@@ -82,7 +82,7 @@ The frame still looks like one clean square; a small white gap is kept between e
 **More ideas we are working on**
 
 - Zoom students can join a lesson, marked "Zoom"; they still need both checks, and a scan alone is treated as suspicious.
-- A whiteboard inside SmartClass: the lecturer draws on the screen instead of the physical board. Often the projector screen covers the board, so drawing on the screen lets the whole room see it, and Zoom students see it clearly instead of a blurry camera shot of the board.
+- A whiteboard inside SmartClass: the lecturer draws on the screen instead of the physical board. Often the projector screen covers the board, so drawing on the screen lets the whole room see it, and Zoom students see it clearly instead of a blurry camera shot of the board. The lecturer can draw on top of the current slide too, not only on a blank page; students see the drawing live on their phones; and the board is saved with the lesson's summary and recording.
 - Upload the class list from a sheet.
 - Take Moodle's features and rebuild them better, so one app replaces Moodle and Zoom for a course, with a UX that is obvious even to a 70-year-old.
 - The phone as the student card (NFC) to open campus doors, so there is no physical card to forget. Only an idea: we will not try it before getting permission from the lecturer and the university's IT.
