@@ -62,6 +62,30 @@ Dates are targets; each milestone ends with a tagged release, a test report and 
 
 **Out of scope:** grading students automatically; tracking students by Wi-Fi, NFC or cameras.
 
+## New ideas (Dec 2026)
+
+**Faster QR scanning from the back of the class (ArUco corners)**
+
+From the back rows the attendance QR is small and fuzzy: the phone can't find the QR's own three corner squares, so scanning is slow and often needs zoom. Today the QR has a plain black square frame around it, but a phone can't detect a plain square either (a classroom is full of squares: slides, windows, the screen edge).
+
+The idea: keep the square frame, and turn its 4 corners into ArUco markers (camera markers with a few big cells and an ID each, 0 to 3):
+
+- The phone finds the 4 markers quickly, even from far away or at a slant, so it knows exactly where the QR is.
+- It zooms the camera on that spot by itself.
+- It straightens the QR (perspective) before reading it, which helps students sitting at the sides.
+- It follows the markers frame by frame, so a shaking hand doesn't lose the QR; a few straightened frames can be combined into one sharper image.
+- Each corner has its own ID, so 2 or 3 visible corners are still enough when someone's head is in the way.
+- The QR keeps flickering inside a frame that stays still, so the phone stays locked on between codes.
+
+The frame still looks like one clean square; a small white gap is kept between each marker and the frame line. Libraries: OpenCV ArUco (Android), js-aruco2 (web). Test: scan time from the back row with and without the markers.
+
+**More ideas we are working on**
+
+- Zoom students can join a lesson, marked "Zoom"; they still need both checks, and a scan alone is treated as suspicious.
+- Upload the class list from a sheet.
+- Take Moodle's features and rebuild them better, so one app replaces Moodle and Zoom for a course, with a UX that is obvious even to a 70-year-old.
+- The phone as the student card (NFC) to open campus doors, so there is no physical card to forget. Only an idea: we will not try it before getting permission from the lecturer and the university's IT.
+
 ## Testing strategy
 
 The Ex2 suites stay and grow: logic unit tests, rules tests on the Firebase emulator, browser tests for the lecturer and the student (desktop and phone sizes), planted-bug runs, and an accessibility check. Each milestone adds its own tests and a test report. The pilot (M2) is the real-world test.
