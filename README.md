@@ -79,6 +79,8 @@ The idea: keep the square frame, and turn its 4 corners into ArUco markers (came
 
 The frame still looks like one clean square; a small white gap is kept between each marker and the frame line. Libraries: OpenCV ArUco (Android), js-aruco2 (web). Test: scan time from the back row with and without the markers.
 
+Another option a friend suggested: switch to YOLO, a small object-detection model trained to find the QR frame in the camera picture, instead of the ArUco markers. We will compare the two.
+
 **More ideas we are working on**
 
 - Zoom students can join a lesson, marked "Zoom"; they still need both checks, and a scan alone is treated as suspicious.
